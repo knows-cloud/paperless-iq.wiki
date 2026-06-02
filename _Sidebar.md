@@ -1,3 +1,2 @@
 ### Documentation
-- [[Home]]
 - [[Settings]]
