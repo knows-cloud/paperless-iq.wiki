@@ -7,6 +7,7 @@
 - [[Discovery]]
 - [[Automation]]
 - [[Grooming]]
+- [[Firefly]]
 
 ### Reference
 - [[LLM-Providers]]
